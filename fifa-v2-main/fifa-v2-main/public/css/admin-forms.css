@@ -1,0 +1,410 @@
+/* ========================================
+   عطارة فيفا - تصميم النماذج الرسمي
+   ======================================== */
+
+/* الألوان الأساسية */
+:root {
+    --primary-color: #64564a;      /* اللون الرئيسي للعناوين والحدود */
+    --accent-color: #a4a46b;       /* اللون الذهبي للتأكيد والعناصر التفاعلية */
+    --text-color: #333;            /* لون النص داخل الحقول */
+    --label-color: #64564a;        /* لون التسمية */
+    --background-color: #ffffff;   /* الخلفية البيضاء */
+    --border-radius: 4px;          /* الحواف المستديرة */
+    --spacing: 20px;               /* المسافات بين الحقول */
+}
+
+/* ========================================
+   تصميم النماذج الأساسي
+   ======================================== */
+
+/* الحاوي الرئيسي للنموذج */
+.fifa-form-container {
+    background: var(--background-color);
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* عنوان النموذج */
+.fifa-form-title {
+    color: var(--primary-color);
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-align: right;
+}
+
+.fifa-form-subtitle {
+    color: var(--label-color);
+    font-size: 14px;
+    margin-bottom: 30px;
+    text-align: right;
+}
+
+/* ========================================
+   تصميم الحقول (Inputs)
+   ======================================== */
+
+/* مجموعة الحقول */
+.fifa-form-group {
+    margin-bottom: var(--spacing);
+}
+
+/* التسميات (Labels) */
+.fifa-form-label {
+    display: block;
+    color: var(--label-color);
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    text-align: right;
+}
+
+.fifa-form-label.required::after {
+    content: " *";
+    color: #dc2626;
+}
+
+/* الحقول النصية */
+.fifa-form-input,
+.fifa-form-textarea,
+.fifa-form-select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: var(--border-radius);
+    font-size: 14px;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    transition: border-color 0.2s ease;
+    text-align: right;
+}
+
+.fifa-form-input:focus,
+.fifa-form-textarea:focus,
+.fifa-form-select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 1px var(--accent-color);
+}
+
+/* النص التوضيحي */
+.fifa-form-input::placeholder,
+.fifa-form-textarea::placeholder {
+    color: #9ca3af;
+    text-align: right;
+}
+
+/* منطقة النص الطويل */
+.fifa-form-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ========================================
+   تصميم الأزرار (Buttons)
+   ======================================== */
+
+/* الأزرار الأساسية */
+.fifa-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    min-width: 120px;
+}
+
+/* الزر الأساسي */
+.fifa-btn-primary {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.fifa-btn-primary:hover {
+    background-color: var(--primary-color);
+}
+
+/* الزر الثانوي */
+.fifa-btn-secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.fifa-btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* مجموعة الأزرار */
+.fifa-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* ========================================
+   تصميم الـ Checkbox
+   ======================================== */
+
+.fifa-checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.fifa-checkbox {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 3px;
+    background-color: var(--background-color);
+    cursor: pointer;
+}
+
+.fifa-checkbox:checked {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.fifa-checkbox-label {
+    color: var(--label-color);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ========================================
+   تصميم الـ Color Picker
+   ======================================== */
+
+.fifa-color-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fifa-color-picker {
+    width: 50px;
+    height: 40px;
+    border: 1px solid #d1d5db;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    padding: 0;
+}
+
+.fifa-color-text {
+    flex: 1;
+}
+
+/* ========================================
+   تصميم الـ File Upload
+   ======================================== */
+
+.fifa-file-upload {
+    border: 2px dashed #d1d5db;
+    border-radius: var(--border-radius);
+    padding: 40px 20px;
+    text-align: center;
+    transition: border-color 0.2s ease;
+    cursor: pointer;
+}
+
+.fifa-file-upload:hover {
+    border-color: var(--accent-color);
+}
+
+.fifa-file-upload-icon {
+    width: 48px;
+    height: 48px;
+    color: #9ca3af;
+    margin: 0 auto 16px;
+}
+
+.fifa-file-upload-text {
+    color: var(--label-color);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.fifa-file-upload-hint {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+/* ========================================
+   رسائل الخطأ
+   ======================================== */
+
+.fifa-form-error {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 4px;
+    text-align: right;
+}
+
+/* ========================================
+   التخطيط المتجاوب (Responsive)
+   ======================================== */
+
+/* الشبكة */
+.fifa-form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing);
+}
+
+.fifa-form-grid-2 {
+    grid-template-columns: 1fr 1fr;
+}
+
+.fifa-form-grid-3 {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+/* في الهواتف */
+@media (max-width: 768px) {
+    .fifa-form-container {
+        padding: 20px;
+        margin: 0 10px;
+    }
+    
+    .fifa-form-grid-2,
+    .fifa-form-grid-3 {
+        grid-template-columns: 1fr;
+    }
+    
+    .fifa-form-actions {
+        flex-direction: column;
+    }
+    
+    .fifa-btn {
+        width: 100%;
+    }
+    
+    .fifa-color-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .fifa-color-picker {
+        width: 100%;
+        height: 50px;
+    }
+}
+
+/* ========================================
+   تحسينات إضافية
+   ======================================== */
+
+/* إزالة الأسهم من حقول الأرقام */
+.fifa-form-input[type="number"]::-webkit-outer-spin-button,
+.fifa-form-input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.fifa-form-input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+/* تحسين مظهر الـ Select */
+.fifa-form-select {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: left 12px center;
+    background-repeat: no-repeat;
+    background-size: 16px;
+    padding-left: 40px;
+}
+
+/* تحسين مظهر الـ Textarea */
+.fifa-form-textarea {
+    line-height: 1.5;
+}
+
+/* تأثيرات التركيز المحسنة */
+.fifa-form-input:focus,
+.fifa-form-textarea:focus,
+.fifa-form-select:focus {
+    box-shadow: 0 0 0 2px rgba(164, 164, 107, 0.1);
+}
+
+/* ========================================
+   فئات مساعدة
+   ======================================== */
+
+.fifa-text-right {
+    text-align: right;
+}
+
+.fifa-text-center {
+    text-align: center;
+}
+
+.fifa-mb-0 {
+    margin-bottom: 0;
+}
+
+.fifa-mb-1 {
+    margin-bottom: 8px;
+}
+
+.fifa-mb-2 {
+    margin-bottom: 16px;
+}
+
+.fifa-mb-3 {
+    margin-bottom: 24px;
+}
+
+.fifa-mt-1 {
+    margin-top: 8px;
+}
+
+.fifa-mt-2 {
+    margin-top: 16px;
+}
+
+.fifa-mt-3 {
+    margin-top: 24px;
+}
+
+/* ========================================
+   تحسينات للخطوط العربية
+   ======================================== */
+
+.fifa-form-input,
+.fifa-form-textarea,
+.fifa-form-select,
+.fifa-form-label {
+    font-family: inherit;
+    direction: rtl;
+}
+
+/* تحسين عرض الأرقام */
+.fifa-form-input[type="number"] {
+    direction: ltr;
+    text-align: left;
+}
+
+/* تحسين عرض الروابط */
+.fifa-form-input[type="url"] {
+    direction: ltr;
+    text-align: left;
+}
+
+/* تحسين عرض البريد الإلكتروني */
+.fifa-form-input[type="email"] {
+    direction: ltr;
+    text-align: left;
+}

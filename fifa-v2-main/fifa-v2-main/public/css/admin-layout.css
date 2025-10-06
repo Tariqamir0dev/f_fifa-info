@@ -1,0 +1,194 @@
+/* Admin Layout Styles */
+.admin-content {
+    min-height: calc(100vh - 4rem);
+    padding-bottom: 4rem; /* Space for developer credit bar */
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Form container improvements */
+.form-container {
+    max-height: calc(100vh - 8rem);
+    overflow-y: auto;
+    padding-bottom: 2rem;
+}
+
+/* Ensure forms are accessible */
+.form-section {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+}
+
+/* Mobile improvements */
+@media (max-width: 768px) {
+    .admin-content {
+        padding-bottom: 6rem; /* More space on mobile */
+    }
+    
+    .form-container {
+        max-height: calc(100vh - 10rem);
+    }
+}
+
+/* Developer credit bar adjustments */
+.developer-credit-bar {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Ensure content doesn't get hidden behind fixed elements */
+.main-content-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+/* Form improvements */
+.form-grid {
+    display: grid;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.form-actions {
+    position: sticky;
+    bottom: 0;
+    background: white;
+    padding: 1rem 0;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 2rem;
+}
+
+/* Loading states */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* Animation improvements */
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Focus improvements */
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    border-color: #3b82f6;
+}
+
+/* Button improvements */
+.btn-primary {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Card improvements */
+.card {
+    transition: all 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Table improvements */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Modal improvements */
+.modal-content {
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Toast notifications */
+.toast {
+    animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* RTL improvements */
+[dir="rtl"] .form-grid {
+    direction: rtl;
+}
+
+[dir="rtl"] .space-x-reverse > * + * {
+    margin-right: 0.75rem;
+    margin-left: 0;
+}
+
+/* Print styles */
+@media print {
+    .developer-credit-bar,
+    .sidebar,
+    .mobile-menu-button {
+        display: none !important;
+    }
+    
+    .main-content {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}

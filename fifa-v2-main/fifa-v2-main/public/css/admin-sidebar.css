@@ -1,0 +1,303 @@
+/* Admin Sidebar Custom Styles */
+
+/* Brand Colors */
+:root {
+    --brand-gold: #a4a46b;
+    --brand-gold-light: #b8b87a;
+    --brand-gold-lighter: rgba(164, 164, 107, 0.1);
+    --brand-brown: #64564a;
+    --brand-brown-light: rgba(100, 86, 74, 0.8);
+}
+
+/* Brand color utility classes */
+.bg-brand-gold {
+    background-color: var(--brand-gold) !important;
+}
+
+.text-brand-brown {
+    color: var(--brand-brown) !important;
+}
+
+.border-brand-gold {
+    border-color: var(--brand-gold) !important;
+}
+
+/* Sidebar item base styles - Simplified */
+.nav-item {
+    transition: background-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Minimal active state styling */
+.nav-item.active,
+.nav-item.bg-brand-gold {
+    background-color: #a4a46b;
+    color: #64564a;
+    border-radius: 6px;
+}
+
+.nav-item.active svg,
+.nav-item.bg-brand-gold svg {
+    color: #64564a !important;
+}
+
+/* Subtle hover effect */
+.nav-item:hover {
+    background-color: rgba(164, 164, 107, 0.1);
+    transition: background-color 0.2s ease;
+}
+
+.nav-item:hover svg {
+    color: #a4a46b;
+    transition: color 0.2s ease;
+}
+
+/* Mobile sidebar animations */
+#admin-sidebar {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+#sidebar-overlay {
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+/* Custom scrollbar for sidebar */
+#admin-sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+#admin-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#admin-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(156, 163, 175, 0.3);
+    border-radius: 2px;
+}
+
+#admin-sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(156, 163, 175, 0.5);
+}
+
+/* Hover effects for cards */
+.hover-lift {
+    transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom focus styles with brand colors */
+.nav-item:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(164, 164, 107, 0.2);
+}
+
+/* Enhanced accessibility for brand colors */
+.nav-item.active,
+.nav-item.bg-brand-gold {
+    /* Ensure sufficient contrast */
+    color: #64564a !important;
+    font-weight: 600;
+}
+
+.nav-item.active svg,
+.nav-item.bg-brand-gold svg {
+    /* Ensure icon visibility */
+    color: #64564a !important;
+    filter: contrast(1.2);
+}
+
+/* Submenu styles */
+#content-management-submenu,
+#social-media-submenu,
+#branches-submenu,
+#company-sections-submenu {
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+#content-management-submenu.hidden,
+#social-media-submenu.hidden,
+#branches-submenu.hidden,
+#company-sections-submenu.hidden {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+#content-management-submenu:not(.hidden),
+#social-media-submenu:not(.hidden),
+#branches-submenu:not(.hidden),
+#company-sections-submenu:not(.hidden) {
+    max-height: 200px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Simplified submenu items styling */
+#content-management-submenu .nav-item,
+#social-media-submenu .nav-item,
+#branches-submenu .nav-item,
+#company-sections-submenu .nav-item,
+#user-management-submenu .nav-item {
+    position: relative;
+    margin-right: 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s ease;
+}
+
+#content-management-submenu .nav-item::before,
+#social-media-submenu .nav-item::before,
+#branches-submenu .nav-item::before,
+#company-sections-submenu .nav-item::before,
+#user-management-submenu .nav-item::before {
+    content: '';
+    position: absolute;
+    right: -0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2px;
+    height: 0;
+    background-color: #a4a46b;
+    border-radius: 1px;
+    transition: height 0.2s ease;
+}
+
+#content-management-submenu .nav-item:hover::before,
+#social-media-submenu .nav-item:hover::before,
+#branches-submenu .nav-item:hover::before,
+#company-sections-submenu .nav-item:hover::before,
+#user-management-submenu .nav-item:hover::before {
+    height: 60%;
+}
+
+#content-management-submenu .nav-item.active::before,
+#social-media-submenu .nav-item.active::before,
+#branches-submenu .nav-item.active::before,
+#company-sections-submenu .nav-item.active::before,
+#user-management-submenu .nav-item.active::before {
+    height: 100%;
+    background-color: #a4a46b;
+}
+
+/* Simplified submenu button active state */
+button[onclick*="toggleSubmenu"].bg-brand-gold {
+    background-color: #a4a46b !important;
+    color: #64564a !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button[onclick*="toggleSubmenu"].bg-brand-gold svg {
+    color: #64564a !important;
+}
+
+/* Arrow rotation animation */
+#content-management-arrow,
+#social-media-arrow,
+#branches-arrow,
+#company-sections-arrow {
+    transition: transform 0.3s ease-in-out;
+}
+
+#content-management-arrow.rotate-180,
+#social-media-arrow.rotate-180,
+#branches-arrow.rotate-180,
+#company-sections-arrow.rotate-180 {
+    transform: rotate(180deg);
+}
+
+/* Custom button styles */
+.logout-button {
+    position: relative;
+    overflow: hidden;
+}
+
+.logout-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.logout-button:hover::before {
+    left: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    #admin-sidebar {
+        box-shadow: -10px 0 25px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* Simplified mobile active states */
+    .nav-item.active,
+    .nav-item.bg-brand-gold {
+        background-color: #a4a46b;
+        color: #64564a;
+    }
+    
+    /* Larger touch targets on mobile */
+    .nav-item {
+        min-height: 48px;
+        padding: 12px 16px;
+    }
+    
+    /* Subtle mobile hover effects */
+    .nav-item:hover {
+        background-color: rgba(164, 164, 107, 0.1);
+    }
+}
+
+/* Dark mode support with brand colors */
+@media (prefers-color-scheme: dark) {
+    #admin-sidebar {
+        background-color: #1f2937;
+        border-color: #374151;
+    }
+    
+    .nav-item {
+        color: #d1d5db;
+    }
+    
+    .nav-item:hover {
+        background-color: rgba(164, 164, 107, 0.1);
+        color: #f9fafb;
+    }
+    
+    /* Maintain brand colors in dark mode */
+    .nav-item.active,
+    .nav-item.bg-brand-gold {
+        background-color: #a4a46b;
+        color: #64564a;
+    }
+    
+    .nav-item.active svg,
+    .nav-item.bg-brand-gold svg {
+        color: #64564a !important;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .nav-item.active,
+    .nav-item.bg-brand-gold {
+        background-color: #a4a46b;
+        color: #000000;
+        border: 1px solid #64564a;
+    }
+    
+    .nav-item.active svg,
+    .nav-item.bg-brand-gold svg {
+        color: #000000 !important;
+    }
+}

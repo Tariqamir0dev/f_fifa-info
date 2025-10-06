@@ -1,0 +1,318 @@
+
+        @font-face {
+            font-family: 'Saudi';
+            src: url('../assest/font/Saudi-Regular.ttf') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        @font-face {
+            font-family: 'Saudi';
+            src: url('../assest/font/Saudi-Bold.ttf') format('truetype');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
+
+
+         
+        body {
+            font-family: 'Saudi', 'Tajawal', sans-serif;
+            font-feature-settings: 'liga' 1, 'kern' 1;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* خلفية متدرجة ناعمة */
+        .login-bg {
+            background: linear-gradient(135deg, #fafbfc 0%, #f1f5f9 50%, #e2e8f0 100%);
+            min-height: 100vh;
+        }
+        
+        /* تصميم رسمي أنيق - وثيقة حكومية */
+        .input-group {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        
+        .field-label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: #645448;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-family: 'Saudi', 'Tajawal', sans-serif;
+        }
+        
+        .input-container {
+            display: flex;
+            align-items: center;
+            border: 1px solid #645448;
+            border-radius: 8px;
+            background: #faf9f7;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+        
+        .input-container:focus-within {
+            border-color: #a7a26d;
+            box-shadow: 0 0 0 1px #a7a26d, 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .input-icon-container {
+            width: 48px;
+            height: 48px;
+            background: #a7a26d;
+            border-right: 1px solid #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px 0 0 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .input-container:focus-within .input-icon-container {
+            background: #a7a26d;
+            border-right-color: #bfdbfe;
+        }
+        
+        .input-icon {
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+        
+        .input-container:focus-within .input-icon {
+            color: #ffffff;
+        }
+        
+        .input-icon svg {
+            width: 1.125rem;
+            height: 1.125rem;
+        }
+        
+        .form-input {
+            flex: 1;
+            padding: 1rem 1.25rem;
+            border: none;
+            background: transparent;
+            font-size: 1rem;
+            color: #111827;
+            outline: none;
+            text-align: right;
+            font-family: 'Saudi', 'Tajawal', sans-serif;
+            font-weight: 400;
+        }
+        
+        .form-input::placeholder {
+            color: #9ca3af;
+            font-style: italic;
+        }
+        
+        .input-underline {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #a7a26d, #a7a26d);
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .input-container:focus-within .input-underline {
+            width: 100%;
+        }
+        
+        /* تأثيرات إضافية للأناقة */
+        .input-container:hover {
+            border-color: #9ca3af;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+        }
+        
+        .input-container:hover .input-icon-container {
+            background: #a7a26d;
+        }
+        
+        /* تحسينات إضافية للحقول */
+        .input-group.focused .input-label {
+            color: hsl(35, 25%, 28%);
+        }
+        
+        .input-group.has-value .input-label {
+            transform: translateY(-2.5rem) scale(0.85);
+            color: hsl(35, 25%, 28%);
+            background: rgba(255, 255, 255, 0.9);
+            padding: 0 0.5rem;
+        }
+        
+        /* تأثيرات إضافية للحقول */
+        .form-input::placeholder {
+            color: transparent;
+            transition: color 0.3s ease;
+        }
+        
+        .form-input:focus::placeholder {
+            color: #9ca3af;
+        }
+        
+        /* زر تسجيل الدخول */
+        .btn-login {
+            background: linear-gradient(135deg, hsl(35, 25%, 28%) 0%, hsl(35, 25%, 35%) 100%);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 4px 15px rgba(139, 69, 19, 0.2);
+        }
+        
+        .btn-login:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+        }
+        
+        .btn-login:active {
+            transform: translateY(0);
+        }
+        
+        .btn-login::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.6s;
+        }
+        
+        .btn-login:hover::before {
+            left: 100%;
+        }
+        
+        /* تأثيرات الشعار */
+        .logo-container {
+            background: linear-gradient(135deg, hsl(35, 25%, 28%) 0%, hsl(35, 25%, 35%) 100%);
+            box-shadow: 0 8px 32px rgba(139, 69, 19, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .logo-container:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 40px rgba(139, 69, 19, 0.3);
+        }
+        
+        /* تأثيرات النص */
+        .text-gradient {
+            background: linear-gradient(135deg, hsl(35, 25%, 28%) 0%, hsl(50, 25%, 55%) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* تأثيرات البطاقة */
+        .login-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .login-card:hover {
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* تأثيرات الإشعارات */
+        .toast {
+            animation: slideInRight 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        /* تأثيرات التحميل */
+        .loading-spinner {
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        /* تأثيرات اللمس */
+        @media (hover: none) and (pointer: coarse) {
+            .form-input:active {
+                transform: scale(0.98);
+            }
+            
+            .btn-login:active {
+                transform: scale(0.95);
+            }
+        }
+        
+        /* تحسينات للشاشات الصغيرة */
+        @media (max-width: 640px) {
+            .login-card {
+                margin: 1rem;
+                padding: 2rem 1.5rem;
+            }
+            
+            .field-label {
+                font-size: 0.8rem;
+                margin-bottom: 0.375rem;
+            }
+            
+            .input-icon-container {
+                width: 44px;
+                height: 44px;
+            }
+            
+            .input-icon svg {
+                width: 1rem;
+                height: 1rem;
+            }
+            
+            .form-input {
+                padding: 0.875rem 1rem;
+                font-size: 0.875rem;
+            }
+        }
+        
+        /* تحسينات للهواتف الصغيرة جداً */
+        @media (max-width: 480px) {
+            .field-label {
+                font-size: 0.75rem;
+                margin-bottom: 0.25rem;
+            }
+            
+            .input-icon-container {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .input-icon svg {
+                width: 0.875rem;
+                height: 0.875rem;
+            }
+            
+            .form-input {
+                padding: 0.75rem 0.875rem;
+                font-size: 0.8rem;
+            }
+        }
+    
