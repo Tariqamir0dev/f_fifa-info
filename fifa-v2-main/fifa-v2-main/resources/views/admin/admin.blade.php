@@ -20,9 +20,9 @@
             
             <!-- User Avatar -->
             <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
-                <span class="text-white font-bold text-sm">
-                    {{ substr(auth()->user()->name ?? 'مستخدم', 0, 1) }}
-                </span>
+                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                </svg>
             </div>
         </div>
     </div>
@@ -43,6 +43,114 @@
     <div class="mb-8">
         <h1 class="text-3xl font-bold text-gray-800 saudi-bold mb-2">مرحباً، {{ auth()->user()->name ?? 'مستخدم' }}</h1>
         <p class="text-gray-600 saudi-regular">مرحباً بك في لوحة تحكم عطارة فيفا</p>
+    </div>
+
+    <!-- Visit Statistics Widget -->
+    <div class="bg-gradient-to-br from-white to-gray-50 rounded-xl shadow-sm border-2 border-[#a4a46b] p-6 mb-8">
+        <!-- Header -->
+        <div class="flex items-center justify-between mb-6 pb-4 border-b-2 border-[#a4a46b]/20">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-[#a4a46b] to-[#64564a] rounded-lg flex items-center justify-center">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold text-[#64564a] saudi-bold">إحصائيات الموقع اليوم</h2>
+                    <p class="text-sm text-gray-600 saudi-regular">بيانات حقيقية ومباشرة</p>
+                </div>
+            </div>
+            <a href="{{ route('admin.analytics.index') }}" class="text-[#a4a46b] hover:text-[#64564a] text-sm font-medium saudi-bold transition-colors duration-200 flex items-center gap-1">
+                عرض التفاصيل
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                </svg>
+            </a>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
+            <!-- Total Visitors -->
+            <div class="bg-white rounded-lg border border-gray-200 p-4 hover:border-[#a4a46b] hover:shadow-md transition-all duration-200 group">
+                <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center group-hover:bg-blue-200 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-gray-600 saudi-regular">الزوار الكلي</p>
+                </div>
+                <p class="text-2xl font-bold text-[#64564a] saudi-bold">{{ number_format($visitStats['today_total']) }}</p>
+                <p class="text-xs text-gray-500 saudi-regular mt-1">{{ number_format($visitStats['today_unique']) }} فريد</p>
+            </div>
+
+            <!-- Mobile Visitors -->
+            <div class="bg-white rounded-lg border border-gray-200 p-4 hover:border-[#a4a46b] hover:shadow-md transition-all duration-200 group">
+                <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center group-hover:bg-green-200 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-gray-600 saudi-regular">من الهواتف</p>
+                </div>
+                <p class="text-2xl font-bold text-[#64564a] saudi-bold">{{ number_format($visitStats['mobile_visits']) }}</p>
+                <p class="text-xs text-gray-500 saudi-regular mt-1">Mobile</p>
+            </div>
+
+            <!-- Desktop Visitors -->
+            <div class="bg-white rounded-lg border border-gray-200 p-4 hover:border-[#a4a46b] hover:shadow-md transition-all duration-200 group">
+                <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center group-hover:bg-purple-200 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-gray-600 saudi-regular">من المكتبي</p>
+                </div>
+                <p class="text-2xl font-bold text-[#64564a] saudi-bold">{{ number_format($visitStats['desktop_visits']) }}</p>
+                <p class="text-xs text-gray-500 saudi-regular mt-1">Desktop</p>
+            </div>
+
+            <!-- Top OS -->
+            <div class="bg-white rounded-lg border border-gray-200 p-4 hover:border-[#a4a46b] hover:shadow-md transition-all duration-200 group">
+                <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center group-hover:bg-orange-200 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-gray-600 saudi-regular">أكثر نظام</p>
+                </div>
+                <p class="text-lg font-bold text-[#64564a] saudi-bold truncate">{{ $visitStats['top_os'] }}</p>
+                <p class="text-xs text-gray-500 saudi-regular mt-1">{{ number_format($visitStats['top_os_count']) }} زيارة</p>
+            </div>
+
+            <!-- Top Page -->
+            <div class="bg-white rounded-lg border border-gray-200 p-4 hover:border-[#a4a46b] hover:shadow-md transition-all duration-200 group">
+                <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 bg-pink-100 rounded-lg flex items-center justify-center group-hover:bg-pink-200 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-gray-600 saudi-regular">أكثر صفحة</p>
+                </div>
+                <p class="text-sm font-bold text-[#64564a] saudi-bold truncate" title="{{ $visitStats['top_page'] }}">{{ Str::limit($visitStats['top_page'], 15) }}</p>
+                <p class="text-xs text-gray-500 saudi-regular mt-1">{{ number_format($visitStats['top_page_visits']) }} زيارة</p>
+            </div>
+        </div>
+
+        <!-- View Details Button -->
+        <div class="mt-6 text-center">
+            <a href="{{ route('admin.analytics.index') }}" class="inline-flex items-center gap-2 px-6 py-3 bg-[#a4a46b] text-white rounded-lg hover:bg-[#64564a] transition-colors duration-200 saudi-bold">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                </svg>
+                عرض الإحصائيات الكاملة
+            </a>
+        </div>
     </div>
 
     <!-- Stats Cards -->

@@ -22,35 +22,39 @@
     border-color: var(--brand-gold) !important;
 }
 
-/* Sidebar item base styles - Simplified */
+/* Sidebar item base styles - Smooth transitions */
 .nav-item {
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition: all 0.2s ease-in-out;
     cursor: pointer;
     position: relative;
+    border-radius: 6px;
 }
 
-/* Minimal active state styling */
+/* Minimal active state styling with smooth effect */
 .nav-item.active,
 .nav-item.bg-brand-gold {
     background-color: #a4a46b;
     color: #64564a;
     border-radius: 6px;
+    transform: translateX(-2px);
 }
 
 .nav-item.active svg,
 .nav-item.bg-brand-gold svg {
     color: #64564a !important;
+    transition: color 0.2s ease-in-out;
 }
 
-/* Subtle hover effect */
+/* Subtle hover effect - same as branches */
 .nav-item:hover {
     background-color: rgba(164, 164, 107, 0.1);
-    transition: background-color 0.2s ease;
+    transition: all 0.2s ease-in-out;
+    transform: translateX(-1px);
 }
 
 .nav-item:hover svg {
     color: #a4a46b;
-    transition: color 0.2s ease;
+    transition: color 0.2s ease-in-out;
 }
 
 /* Mobile sidebar animations */
@@ -113,11 +117,12 @@
     filter: contrast(1.2);
 }
 
-/* Submenu styles */
+/* Submenu styles - Same as branches section */
 #content-management-submenu,
 #social-media-submenu,
 #branches-submenu,
-#company-sections-submenu {
+#company-sections-submenu,
+#user-management-submenu {
     transition: all 0.3s ease-in-out;
     overflow: hidden;
 }
@@ -125,7 +130,8 @@
 #content-management-submenu.hidden,
 #social-media-submenu.hidden,
 #branches-submenu.hidden,
-#company-sections-submenu.hidden {
+#company-sections-submenu.hidden,
+#user-management-submenu.hidden {
     max-height: 0;
     opacity: 0;
     transform: translateY(-10px);
@@ -134,8 +140,9 @@
 #content-management-submenu:not(.hidden),
 #social-media-submenu:not(.hidden),
 #branches-submenu:not(.hidden),
-#company-sections-submenu:not(.hidden) {
-    max-height: 200px;
+#company-sections-submenu:not(.hidden),
+#user-management-submenu:not(.hidden) {
+    max-height: 500px;
     opacity: 1;
     transform: translateY(0);
 }
@@ -149,9 +156,10 @@
     position: relative;
     margin-right: 1rem;
     border-radius: 0.5rem;
-    transition: background-color 0.2s ease;
+    transition: all 0.2s ease-in-out;
 }
 
+/* Side border indicator - same as branches */
 #content-management-submenu .nav-item::before,
 #social-media-submenu .nav-item::before,
 #branches-submenu .nav-item::before,
@@ -162,11 +170,21 @@
     right: -0.5rem;
     top: 50%;
     transform: translateY(-50%);
-    width: 2px;
+    width: 3px;
     height: 0;
     background-color: #a4a46b;
-    border-radius: 1px;
-    transition: height 0.2s ease;
+    border-radius: 2px;
+    transition: height 0.3s ease-in-out;
+}
+
+/* Hover state - smooth slide in */
+#content-management-submenu .nav-item:hover,
+#social-media-submenu .nav-item:hover,
+#branches-submenu .nav-item:hover,
+#company-sections-submenu .nav-item:hover,
+#user-management-submenu .nav-item:hover {
+    background-color: rgba(164, 164, 107, 0.08);
+    padding-right: 0.25rem;
 }
 
 #content-management-submenu .nav-item:hover::before,
@@ -177,6 +195,16 @@
     height: 60%;
 }
 
+/* Active state - full height indicator with background */
+#content-management-submenu .nav-item.active,
+#social-media-submenu .nav-item.active,
+#branches-submenu .nav-item.active,
+#company-sections-submenu .nav-item.active,
+#user-management-submenu .nav-item.active {
+    background-color: rgba(164, 164, 107, 0.12);
+    padding-right: 0.5rem;
+}
+
 #content-management-submenu .nav-item.active::before,
 #social-media-submenu .nav-item.active::before,
 #branches-submenu .nav-item.active::before,
@@ -184,6 +212,7 @@
 #user-management-submenu .nav-item.active::before {
     height: 100%;
     background-color: #a4a46b;
+    width: 4px;
 }
 
 /* Simplified submenu button active state */
@@ -197,18 +226,20 @@ button[onclick*="toggleSubmenu"].bg-brand-gold svg {
     color: #64564a !important;
 }
 
-/* Arrow rotation animation */
+/* Arrow rotation animation - same as branches section */
 #content-management-arrow,
 #social-media-arrow,
 #branches-arrow,
-#company-sections-arrow {
+#company-sections-arrow,
+#user-management-arrow {
     transition: transform 0.3s ease-in-out;
 }
 
 #content-management-arrow.rotate-180,
 #social-media-arrow.rotate-180,
 #branches-arrow.rotate-180,
-#company-sections-arrow.rotate-180 {
+#company-sections-arrow.rotate-180,
+#user-management-arrow.rotate-180 {
     transform: rotate(180deg);
 }
 
@@ -244,17 +275,39 @@ button[onclick*="toggleSubmenu"].bg-brand-gold svg {
     .nav-item.bg-brand-gold {
         background-color: #a4a46b;
         color: #64564a;
+        transform: translateX(-2px);
     }
     
     /* Larger touch targets on mobile */
     .nav-item {
         min-height: 48px;
         padding: 12px 16px;
+        transition: all 0.2s ease-in-out;
     }
     
     /* Subtle mobile hover effects */
     .nav-item:hover {
         background-color: rgba(164, 164, 107, 0.1);
+        transform: translateX(-1px);
+    }
+    
+    /* Enhanced submenu animations on mobile */
+    #content-management-submenu,
+    #social-media-submenu,
+    #branches-submenu,
+    #company-sections-submenu,
+    #user-management-submenu {
+        transition: all 0.3s ease-in-out;
+    }
+    
+    /* Touch-friendly submenu items */
+    #content-management-submenu .nav-item,
+    #social-media-submenu .nav-item,
+    #branches-submenu .nav-item,
+    #company-sections-submenu .nav-item,
+    #user-management-submenu .nav-item {
+        min-height: 44px;
+        padding: 10px 14px;
     }
 }
 

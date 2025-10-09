@@ -135,6 +135,7 @@ class CompanySectionService
             'contact_number' => 'nullable|string|max:20',
             'whatsapp_phone' => 'nullable|string|max:20',
             'url' => 'nullable|url|max:255',
+            'url_button_text' => 'nullable|string|max:50',
             'color' => 'required|string',
             'is_active' => 'boolean',
             'order' => 'integer|min:0',
@@ -143,7 +144,7 @@ class CompanySectionService
         $validatedData = $request->validate($rules);
         
         // Clean empty strings to null for nullable fields
-        $nullableFields = ['contact_number', 'whatsapp_phone', 'url'];
+        $nullableFields = ['contact_number', 'whatsapp_phone', 'url', 'url_button_text'];
         foreach ($nullableFields as $field) {
             if (isset($validatedData[$field]) && trim($validatedData[$field]) === '') {
                 $validatedData[$field] = null;

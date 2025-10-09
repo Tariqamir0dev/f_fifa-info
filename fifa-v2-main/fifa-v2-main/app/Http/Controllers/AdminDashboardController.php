@@ -7,8 +7,10 @@ use App\Models\content_mangment;
 use App\Models\CompanySection;
 use App\Models\SocialMedia;
 use App\Models\User;
+use App\Models\Visit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Carbon\Carbon;
 
 class AdminDashboardController extends Controller
 {
@@ -22,8 +24,9 @@ class AdminDashboardController extends Controller
         // Get real data from database
         $stats = $this->getDashboardStats();
         $recentActivity = $this->getRecentActivity();
+        $visitStats = $this->getVisitStats();
         
-        return view('admin.admin', compact('stats', 'recentActivity'));
+        return view('admin.admin', compact('stats', 'recentActivity', 'visitStats'));
     }
 
     /**
@@ -162,5 +165,52 @@ class AdminDashboardController extends Controller
 
         // Sort by time and take the most recent 6 activities
         return $activities->sortByDesc('time')->take(6);
+    }
+
+    /**
+     * Get visit statistics for dashboard widget
+     *
+     * @return array
+     */
+    private function getVisitStats()
+    {
+        // Get today's visits
+        $todayTotal = Visit::notBot()->today()->count();
+        $todayUnique = Visit::notBot()->today()->distinct('visitor_hash')->count();
+        
+        // Get mobile visits today
+        $mobileVisits = Visit::notBot()->today()->where('device_type', 'mobile')->count();
+        
+        // Get desktop visits today
+        $desktopVisits = Visit::notBot()->today()->where('device_type', 'desktop')->count();
+        
+        // Get most used OS today
+        $topOS = Visit::notBot()
+            ->today()
+            ->select('os')
+            ->selectRaw('COUNT(*) as count')
+            ->groupBy('os')
+            ->orderByDesc('count')
+            ->first();
+        
+        // Get most visited page today
+        $topPage = Visit::notBot()
+            ->today()
+            ->select('path')
+            ->selectRaw('COUNT(*) as visits')
+            ->groupBy('path')
+            ->orderByDesc('visits')
+            ->first();
+
+        return [
+            'today_total' => $todayTotal,
+            'today_unique' => $todayUnique,
+            'mobile_visits' => $mobileVisits,
+            'desktop_visits' => $desktopVisits,
+            'top_os' => $topOS->os ?? 'N/A',
+            'top_os_count' => $topOS->count ?? 0,
+            'top_page' => $topPage->path ?? '/',
+            'top_page_visits' => $topPage->visits ?? 0,
+        ];
     }
 }

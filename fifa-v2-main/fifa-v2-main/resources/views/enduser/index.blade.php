@@ -203,81 +203,87 @@
                 <div class="mb-8 md:mb-12">
                     <h2 class="section-title saudi-bold text-xl md:text-2xl text-primary mb-4 md:mb-5 text-center">تسوق معنا</h2>
                     
-                    <!-- Mobile Layout: Stacked -->
-                    <div class="block md:hidden space-y-4">
-                        <!-- Shopping Button -->
-                        <a href="https://fyfaa.com/" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-6 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
-                            </svg>
-                            <span class="saudi-bold text-lg">تسوق عبر متجرنا </span>
-                        </a>
+                    <!-- Mobile Layout: 2 Columns Grid -->
+                    <div class="block md:hidden">
+                        <!-- Row 1: Shopping & App Store -->
+                        <div class="grid grid-cols-2 gap-3 mb-3">
+                            <!-- Shopping Button -->
+                            <a href="https://fyfaa.com/" target="_blank" rel="noopener noreferrer" 
+                               class="icon-button flex items-center justify-start gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 font-medium">
+                                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                                </svg>
+                                <span>تسوق عبر متجرنا</span>
+                            </a>
+                            
+                            <!-- App Store -->
+                            <a href="https://apps.apple.com/us/app/%D8%B9%D8%B7%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A%D9%81%D8%A7/id1537365676" target="_blank" rel="noopener noreferrer" 
+                               class="icon-button flex items-center justify-start gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 font-medium">
+                                <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                                </svg>
+                                <span>App Store</span>
+                            </a>
+                        </div>
                         
-                        <!-- App Store -->
-                        <a href="https://apps.apple.com/us/app/%D8%B9%D8%B7%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A%D9%81%D8%A7/id1537365676" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95">
-                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                            </svg>
-                            <span class="saudi-bold text-base">على App Store</span>
-                        </a>
-                        
-                        <!-- Google Play -->
-                        <a href="https://play.google.com/store/apps/details?id=store.zid.itarahfifa.zstores" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95">
-                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
-                            </svg>
-                            <span class="saudi-bold text-base">على Google Play</span>
-                        </a>
-                        
-                        <!-- WhatsApp Order -->
-                        <a href="https://wa.me/966555630192" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95">
-                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
-                            </svg>
-                            <span class="saudi-bold text-base">اطلب عبر الواتساب</span>
-                        </a>
+                        <!-- Row 2: Google Play & WhatsApp -->
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- Google Play -->
+                            <a href="https://play.google.com/store/apps/details?id=store.zid.itarahfifa.zstores" target="_blank" rel="noopener noreferrer" 
+                               class="icon-button flex items-center justify-start gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 font-medium">
+                                <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+                                </svg>
+                                <span>Google Play</span>
+                            </a>
+                            
+                            <!-- WhatsApp Order -->
+                            <a href="https://wa.me/966555630192" target="_blank" rel="noopener noreferrer" 
+                               class="icon-button flex items-center justify-start gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 font-medium">
+                                <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                </svg>
+                                <span>اطلب واتساب</span>
+                            </a>
+                        </div>
                     </div>
                     
                     <!-- Desktop Layout: Single Row -->
                     <div class="hidden md:flex items-center justify-center gap-4 max-w-4xl mx-auto">
                         <!-- Shopping Button -->
                         <a href="https://fyfaa.com/" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-6 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 flex-1 max-w-xs">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                           class="icon-button flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 flex-1 max-w-xs font-medium">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
                             </svg>
-                            <span class="saudi-bold text-lg">تسوق عبر متجرنا  </span>
+                            <span>تسوق عبر متجرنا</span>
                         </a>
                         
                         <!-- App Store -->
                         <a href="https://apps.apple.com/us/app/%D8%B9%D8%B7%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A%D9%81%D8%A7/id1537365676" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 flex-1 max-w-xs">
-                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                           class="icon-button flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 flex-1 max-w-xs font-medium">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
                             </svg>
-                            <span class="saudi-bold text-base">على App Store</span>
+                            <span>App Store</span>
                         </a>
                         
                         <!-- Google Play -->
                         <a href="https://play.google.com/store/apps/details?id=store.zid.itarahfifa.zstores" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 flex-1 max-w-xs">
-                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                           class="icon-button flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 flex-1 max-w-xs font-medium">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
                             </svg>
-                            <span class="saudi-bold text-base">على Google Play</span>
+                            <span>Google Play</span>
                         </a>
                         
                         <!-- WhatsApp Order -->
                         <a href="https://wa.me/966555630192" target="_blank" rel="noopener noreferrer" 
-                           class="icon-button flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 flex-1 max-w-xs">
-                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                           class="icon-button flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-[#645448] text-[#645448] hover:bg-[#a7a26d] hover:text-white transition-colors duration-200 flex-1 max-w-xs font-medium">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
                             </svg>
-                            <span class="saudi-bold text-base">اطلب عبر الواتساب</span>
+                            <span>اطلب واتساب</span>
                         </a>
                     </div>
                 </div>
@@ -443,77 +449,99 @@ fill="currentColor" viewBox="0 0 24 24">
                         </div>
                     </div>
                         
-                        <!-- Branches Cards with Site Design -->
-                        <div class="max-w-6xl mx-auto">
-                            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-                                @foreach($branches as $branch)
-                                    <div class="branch-card bg-white rounded-lg border-2 border-gray-200 overflow-hidden hover:border-primary hover:shadow-lg transition-all duration-300">
-                                        <!-- Branch Header -->
-                                        <div class="branch-header flex items-center justify-between p-4 cursor-pointer hover:bg-gray-50 transition-colors duration-200" 
-                                             onclick="toggleBranch({{ $branch->id }})">
-                                            <div class="flex items-center gap-3">
-                                                <div class="flex items-center justify-center w-10 h-10 bg-primary rounded-full">
-                                                    <span class="text-white text-sm font-bold">{{ $loop->iteration }}</span>
-                                                </div>
-                                                <div>
-                                                    <h3 class="font-semibold text-gray-800 text-sm saudi-bold">{{ $branch->name }}</h3>
-                                                    <p class="text-xs text-gray-500 saudi-regular">{{ $branch->location }}</p>
+                        <!-- Branches Cards with Company Design Style -->
+                        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-3">
+                            @foreach($branches as $branch)
+                                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                                    <button class="w-full p-4 text-right flex items-center justify-between hover:bg-gray-50 transition-colors duration-200"
+                                            onclick="fyfaApp.toggleDepartment('branch-{{ $branch->id }}')"
+                                            id="branch-{{ $branch->id }}-btn">
+                                        <div class="flex items-center gap-3 flex-1">
+                                            <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                                                <div class="w-4 h-4 text-white">
+                                                    <!-- Branch Icon -->
+                                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                                    </svg>
                                                 </div>
                                             </div>
-                                            <svg class="w-5 h-5 text-gray-400 transition-transform duration-200 branch-arrow" 
-                                                 id="arrow-{{ $branch->id }}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-                                            </svg>
+                                            <div class="flex-1 text-right">
+                                                <h3 class="saudi-bold text-base text-primary">{{ $branch->name }}</h3>
+                                                @if(!empty($branch->location) && trim($branch->location) !== '')
+                                                    <p class="text-xs text-gray-600 saudi-regular">{{ $branch->location }}</p>
+                                                @else
+                                                    <p class="text-xs text-gray-600 saudi-regular">فرع عطارة فيفا</p>
+                                                @endif
+                                            </div>
                                         </div>
-                                        
-                                        <!-- Branch Actions (Hidden by default) -->
-                                        <div class="branch-actions hidden p-3 pt-0" id="actions-{{ $branch->id }}">
-                                            <div class="flex flex-col gap-1.5">
-                                                <!-- Call Button - Only show if phone exists -->
+                                        <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 flex-shrink-0" 
+                                             id="branch-{{ $branch->id }}-icon"
+                                             fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                        </svg>
+                                    </button>
+                                    
+                                    <div class="department-content hidden" id="branch-{{ $branch->id }}-content">
+                                        <div class="px-4 md:px-6 pb-4 md:pb-6 space-y-3">
+                                            <div class="flex flex-col gap-2">
+                                                <!-- زر الاتصال - Only show if phone exists -->
                                                 @if(!empty($branch->phone) && trim($branch->phone) !== '')
                                                     <a href="tel:{{ $branch->formatted_phone }}" 
-                                                       class="w-full flex items-center justify-center gap-1.5 px-3 py-2 text-white rounded-lg transition-colors duration-200 call-button">
-                                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                       class="w-full bg-primary text-white px-4 py-3 rounded-lg text-center font-medium hover:bg-primary/90 transition-colors duration-200 flex items-center justify-center gap-2">
+                                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
                                                         </svg>
-                                                        <span class="saudi-regular text-xs">اتصال</span>
+                                                        <span>اتصال</span>
                                                     </a>
                                                 @endif
                                                 
-                                                <!-- WhatsApp Button - Only show if whatsapp_phone exists -->
+                                                <!-- زر الواتساب -->
                                                 @if(!empty($branch->whatsapp_phone) && trim($branch->whatsapp_phone) !== '')
-                                                    <a href="https://wa.me/{{ str_replace(['+', ' ', '-'], '', $branch->whatsapp_phone) }}" 
+                                                    @php
+                                                        // تنسيق رقم الواتساب (بدون +)
+                                                        $phone = preg_replace('/[^0-9]/', '', $branch->whatsapp_phone);
+                                                        if (strlen($phone) == 10 && substr($phone, 0, 1) == '5') {
+                                                            $whatsappNumber = '966' . $phone;
+                                                        } elseif (strlen($phone) == 12 && substr($phone, 0, 3) == '966') {
+                                                            $whatsappNumber = $phone;
+                                                        } else {
+                                                            $whatsappNumber = $phone;
+                                                        }
+                                                    @endphp
+                                                    <a href="https://wa.me/{{ $whatsappNumber }}" 
                                                        target="_blank"
-                                                       class="w-full flex items-center justify-center gap-1.5 px-3 py-2 text-white rounded-lg transition-colors duration-200 whatsapp-button">
-                                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+                                                       rel="noopener noreferrer"
+                                                       class="w-full bg-green-500 text-white px-4 py-3 rounded-lg text-center font-medium hover:bg-green-600 transition-colors duration-200 flex items-center justify-center gap-2">
+                                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                                             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
                                                         </svg>
-                                                        <span class="saudi-regular text-xs">واتساب</span>
+                                                        <span>واتساب</span>
                                                     </a>
                                                 @endif
                                                 
-                                                <!-- Directions Button - Only show if location exists -->
+                                                <!-- زر الاتجاهات - Only show if location exists -->
                                                 @if(!empty($branch->location) && trim($branch->location) !== '')
                                                     <button onclick="openDirections('{{ $branch->location }}')" 
-                                                            class="w-full flex items-center justify-center gap-1.5 px-3 py-2 text-white rounded-lg transition-colors duration-200 directions-button">
-                                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                                                            class="w-full text-white px-4 py-3 rounded-lg text-center font-medium transition-colors duration-200 flex items-center justify-center gap-2" style="background-color: #a4a46b;">
+                                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
                                                         </svg>
-                                                        <span class="saudi-regular text-xs">الاتجاهات</span>
+                                                        <span>الاتجاهات</span>
                                                     </button>
                                                 @endif
                                                 
                                                 <!-- Show message if no actions available -->
                                                 @if(empty($branch->phone) && empty($branch->whatsapp_phone) && empty($branch->location))
-                                                    <div class="text-center text-gray-500 saudi-regular text-xs py-2">
+                                                    <div class="text-center text-gray-500 saudi-regular text-sm py-2">
                                                         لا توجد معلومات اتصال متاحة
                                                     </div>
                                                 @endif
                                             </div>
                                         </div>
                                     </div>
-                                @endforeach
-                            </div>
+                                </div>
+                            @endforeach
                         </div>
                     @else
                         <div class="text-center text-gray-500 saudi-regular">
@@ -531,13 +559,53 @@ fill="currentColor" viewBox="0 0 24 24">
                     </p>
                     
                     <!-- Contact Buttons -->
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto mb-8">
+                    <!-- Mobile Layout: 2 Columns Grid -->
+                    <div class="block md:hidden mb-8">
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- WhatsApp Contact -->
+                            <a href="https://wa.me/966555630192" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               aria-label="تواصل معنا عبر WhatsApp"
+                               class="group relative flex items-center justify-start gap-2 px-3 py-3 rounded-xl border border-[#645448] text-[#645448] hover:bg-gradient-to-r hover:from-[#645448] hover:to-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 hover:shadow-lg">
+                                <!-- Background Circle with Gradient -->
+                                <div class="absolute inset-0 bg-gradient-to-r from-[#645448]/20 to-[#a7a26d]/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                
+                                <!-- WhatsApp Icon -->
+                                <svg class="w-6 h-6 flex-shrink-0 relative z-10" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                </svg>
+                                
+                                <!-- Text Label -->
+                                <span class="text-sm saudi-bold relative z-10">تواصل معنا</span>
+                            </a>
+                            
+                            <!-- Direct Call -->
+                            <a href="tel:8002440226" 
+                               aria-label="اتصل بنا مباشرة"
+                               class="group relative flex items-center justify-start gap-2 px-3 py-3 rounded-xl border border-[#645448] text-[#645448] hover:bg-gradient-to-r hover:from-[#645448] hover:to-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 hover:shadow-lg">
+                                <!-- Background Circle with Gradient -->
+                                <div class="absolute inset-0 bg-gradient-to-r from-[#645448]/20 to-[#a7a26d]/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                
+                                <!-- Phone Icon -->
+                                <svg class="w-6 h-6 flex-shrink-0 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                                
+                                <!-- Text Label -->
+                                <span class="text-sm saudi-bold relative z-10">اتصال مباشر</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Desktop Layout: 2 Columns Centered -->
+                    <div class="hidden md:flex items-center justify-center gap-4 max-w-2xl mx-auto mb-8">
                         <!-- WhatsApp Contact -->
                         <a href="https://wa.me/966555630192" 
                            target="_blank" 
                            rel="noopener noreferrer"
                            aria-label="تواصل معنا عبر WhatsApp"
-                           class="group relative flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-gradient-to-r hover:from-[#645448] hover:to-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 hover:shadow-lg">
+                           class="group relative flex items-center justify-center gap-3 px-6 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-gradient-to-r hover:from-[#645448] hover:to-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 hover:shadow-lg flex-1">
                             <!-- Background Circle with Gradient -->
                             <div class="absolute inset-0 bg-gradient-to-r from-[#645448]/20 to-[#a7a26d]/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             
@@ -559,7 +627,7 @@ fill="currentColor" viewBox="0 0 24 24">
                         <!-- Direct Call -->
                         <a href="tel:8002440226" 
                            aria-label="اتصل بنا مباشرة"
-                           class="group relative flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-gradient-to-r hover:from-[#645448] hover:to-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 hover:shadow-lg">
+                           class="group relative flex items-center justify-center gap-3 px-6 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-gradient-to-r hover:from-[#645448] hover:to-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 hover:shadow-lg flex-1">
                             <!-- Background Circle with Gradient -->
                             <div class="absolute inset-0 bg-gradient-to-r from-[#645448]/20 to-[#a7a26d]/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             
@@ -577,32 +645,6 @@ fill="currentColor" viewBox="0 0 24 24">
                                 <div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-[#645448]"></div>
                             </div>
                         </a>
-                        
-                        <!-- Customer Service -->
-                        <a href="https://wa.me/966555630192" 
-                           target="_blank" 
-                           rel="noopener noreferrer"
-                           aria-label="اطلب عبر خدمة العملاء"
-                           class="group relative flex items-center justify-center gap-3 px-4 py-4 rounded-xl border border-[#645448] text-[#645448] hover:bg-gradient-to-r hover:from-[#645448] hover:to-[#a7a26d] hover:text-white transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 hover:shadow-lg">
-                            <!-- Background Circle with Gradient -->
-                            <div class="absolute inset-0 bg-gradient-to-r from-[#645448]/20 to-[#a7a26d]/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                            
-                            <!-- Customer Service Icon -->
-                            <svg class="w-6 h-6 relative z-10" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
-                            </svg>
-                            
-                            <!-- Text Label -->
-                            <span class="text-base saudi-bold relative z-10">اطلب عبر خدمة العملاء</span>
-                            
-                            <!-- Tooltip -->
-                            <div class="absolute -top-10 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 bg-[#645448] text-[#a7a26d] px-3 py-1 text-xs rounded-lg whitespace-nowrap pointer-events-none">
-                                اطلب عبر خدمة العملاء
-                                <div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-[#645448]"></div>
-                            </div>
-                        </a>
-                        
-                     
                     </div>
                     
                     <!-- Company Departments -->
@@ -782,11 +824,11 @@ fill="currentColor" viewBox="0 0 24 24">
                                                     <a href="{{ $section->formatted_url }}" 
                                            target="_blank"
                                            rel="noopener noreferrer"
-                                           class="w-full bg-blue-500 text-white px-4 py-3 rounded-lg text-center font-medium hover:bg-blue-600 transition-colors duration-200 flex items-center justify-center gap-2">
+                                           class="w-full text-white px-4 py-3 rounded-lg text-center font-medium transition-colors duration-200 flex items-center justify-center gap-2" style="background-color: #a4a46b;">
                                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
                                             </svg>
-                                            <span>الموقع</span>
+                                            <span>{{ $section->url_button_text ?? 'الموقع' }}</span>
                                         </a>
                                                 @endif
                                     </div>

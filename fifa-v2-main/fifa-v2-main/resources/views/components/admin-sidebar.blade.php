@@ -26,9 +26,9 @@
     <div class="p-6 border-b border-gray-200">
         <div class="flex items-center space-x-3 space-x-reverse">
             <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
-                <span class="text-white font-bold text-sm">
-                    {{ substr(auth()->user()->name ?? 'مستخدم', 0, 1) }}
-                </span>
+                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                </svg>
             </div>
             <div>
                 <p class="text-sm font-medium text-gray-800 saudi-bold">{{ auth()->user()->name ?? 'مستخدم' }}</p>
@@ -250,6 +250,14 @@
             </div>
         </div>
 
+        <!-- Analytics -->
+        <a href="{{ route('admin.analytics.index') }}" 
+           class="nav-item flex items-center space-x-3 space-x-reverse px-4 py-3 rounded-lg text-gray-700 hover:bg-indigo-50 hover:text-indigo-700 transition-all duration-200 group {{ str_starts_with($currentRoute, 'admin.analytics') ? 'bg-indigo-100 text-indigo-700 border-r-4 border-indigo-500' : '' }}">
+            <svg class="w-5 h-5 transition-colors duration-200 {{ str_starts_with($currentRoute, 'admin.analytics') ? 'text-indigo-600' : 'text-gray-500 group-hover:text-indigo-600' }}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+            </svg>
+            <span class="saudi-regular font-medium">الإحصائيات والتحليلات</span>
+        </a>
       
         <!-- Settings -->
         {{-- <a href="#" 

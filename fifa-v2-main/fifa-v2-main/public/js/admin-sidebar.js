@@ -306,27 +306,42 @@ function initTooltips() {
     });
 }
 
-// Toggle submenu function
+// Toggle submenu function - Enhanced with smooth animations
 function toggleSubmenu(submenuId) {
     const submenu = document.getElementById(submenuId + '-submenu');
     const arrow = document.getElementById(submenuId + '-arrow');
     const button = document.querySelector(`button[onclick="toggleSubmenu('${submenuId}')"]`);
     
     if (submenu && arrow && button) {
-        // Close all other submenus first
-        closeAllSubmenus();
+        const isCurrentlyOpen = !submenu.classList.contains('hidden');
+        
+        // Close all other submenus first (except the current one if it's open)
+        if (!isCurrentlyOpen) {
+            closeAllSubmenus();
+        }
         
         if (submenu.classList.contains('hidden')) {
+            // Opening animation
             submenu.classList.remove('hidden');
-            arrow.classList.add('rotate-180');
-            button.classList.add('bg-brand-gold');
+            
+            // Trigger reflow for smooth animation
+            submenu.offsetHeight;
+            
+            setTimeout(() => {
+                arrow.classList.add('rotate-180');
+                button.classList.add('bg-brand-gold');
+            }, 10);
             
             // Save submenu state
             localStorage.setItem('openSubmenu', submenuId);
         } else {
-            submenu.classList.add('hidden');
+            // Closing animation
             arrow.classList.remove('rotate-180');
             button.classList.remove('bg-brand-gold');
+            
+            setTimeout(() => {
+                submenu.classList.add('hidden');
+            }, 300); // Match CSS transition duration
             
             // Clear saved submenu state
             localStorage.removeItem('openSubmenu');

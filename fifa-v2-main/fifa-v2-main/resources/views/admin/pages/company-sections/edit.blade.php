@@ -87,6 +87,23 @@
                         <p class="mt-1 text-sm text-red-600 saudi-regular">{{ $message }}</p>
                     @enderror
                 </div>
+
+                <!-- URL Button Text -->
+                <div>
+                    <label for="url_button_text" class="block text-sm font-medium text-gray-700 saudi-regular mb-2">
+                        نص زر الموقع (اختياري)
+                    </label>
+                    <input type="text" 
+                           id="url_button_text" 
+                           name="url_button_text" 
+                           value="{{ old('url_button_text', $companySection->url_button_text) }}"
+                           class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 saudi-regular @error('url_button_text') border-red-500 @enderror"
+                           placeholder="مثال: زيارة الموقع، اكتشف المزيد">
+                    <p class="mt-1 text-xs text-gray-500 saudi-regular">سيظهر هذا النص على زر الموقع. إذا تركته فارغاً، سيظهر 'الموقع' افتراضياً.</p>
+                    @error('url_button_text')
+                        <p class="mt-1 text-sm text-red-600 saudi-regular">{{ $message }}</p>
+                    @enderror
+                </div>
             </div>
 
             <!-- Description -->

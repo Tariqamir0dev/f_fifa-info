@@ -83,6 +83,18 @@ Route::prefix('admin/users')->name('admin.users.')->group(function () {
     Route::post('/{user}/toggle-status', [UserController::class, 'toggleStatus'])->name('toggle-status');
 });
 
+// Analytics Routes
+Route::prefix('admin/analytics')->name('admin.analytics.')->group(function () {
+    Route::get('/', [\App\Http\Controllers\Admin\AnalyticsController::class, 'index'])->name('index');
+    Route::get('/api/overview', [\App\Http\Controllers\Admin\AnalyticsController::class, 'overview'])->name('api.overview');
+    Route::get('/api/devices', [\App\Http\Controllers\Admin\AnalyticsController::class, 'devices'])->name('api.devices');
+    Route::get('/api/os', [\App\Http\Controllers\Admin\AnalyticsController::class, 'operatingSystems'])->name('api.os');
+    Route::get('/api/browsers', [\App\Http\Controllers\Admin\AnalyticsController::class, 'browsers'])->name('api.browsers');
+    Route::get('/api/pages', [\App\Http\Controllers\Admin\AnalyticsController::class, 'topPages'])->name('api.pages');
+    Route::get('/api/timeline', [\App\Http\Controllers\Admin\AnalyticsController::class, 'timeline'])->name('api.timeline');
+    Route::get('/export', [\App\Http\Controllers\Admin\AnalyticsController::class, 'export'])->name('export');
+});
+
     
 });
 

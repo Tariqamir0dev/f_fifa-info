@@ -77,6 +77,21 @@
                         <p class="fifa-form-error">{{ $message }}</p>
                     @enderror
                 </div>
+
+                <!-- URL Button Text -->
+                <div class="fifa-form-group">
+                    <label for="url_button_text" class="fifa-form-label">نص زر الموقع</label>
+                    <input type="text" 
+                           id="url_button_text" 
+                           name="url_button_text" 
+                           value="{{ old('url_button_text') }}"
+                           class="fifa-form-input"
+                           placeholder="مثال: زيارة الموقع، اكتشف المزيد (اتركه فارغاً لعرض 'الموقع')">
+                    <p class="text-sm text-gray-500 mt-1">سيظهر هذا النص على زر الموقع. إذا تركته فارغاً، سيظهر 'الموقع' افتراضياً.</p>
+                    @error('url_button_text')
+                        <p class="fifa-form-error">{{ $message }}</p>
+                    @enderror
+                </div>
             </div>
 
             <!-- Description -->

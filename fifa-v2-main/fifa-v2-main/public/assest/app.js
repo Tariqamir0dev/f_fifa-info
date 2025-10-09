@@ -522,6 +522,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+/**
+ * فتح الاتجاهات في خرائط جوجل
+ */
+function openDirections(location) {
+    if (!location || location.trim() === '') {
+        console.error('No location provided');
+        return;
+    }
+    
+    // فتح خرائط جوجل مع الموقع
+    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
+    window.open(mapsUrl, '_blank');
+}
+
 // إضافة دعم PWA (اختياري)
 if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {

@@ -14,6 +14,7 @@ class CompanySection extends Model
         'contact_number',
         'whatsapp_phone',
         'url',
+        'url_button_text',
         'color',
         'is_active',
         'order',
